@@ -1,10 +1,8 @@
 command_id: 7E0.7E8.221169
 test_cases:
 - expected_values:
-    MAZDA_MX_5_TPCT: 98
-    MAZDA_TPCT: 98
+    CX7_TPCT_RAW: 6272
   response: '7E8056211691880'
 - expected_values:
-    MAZDA_MX_5_TPCT: 99
-    MAZDA_TPCT: 99
+    CX7_TPCT_RAW: 6336
   response: 7E80562116918C0
