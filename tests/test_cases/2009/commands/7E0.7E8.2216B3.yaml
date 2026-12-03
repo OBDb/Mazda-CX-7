@@ -1,11 +1,11 @@
 command_id: 7E0.7E8.2216B3
 test_cases:
 - expected_values:
-    MAZDA_BARO_V_V2: 51.136
+    CX7_BARO_V_V2_RAW: 51136
   response: 7E8056216B3C7C0
 - expected_values:
-    MAZDA_BARO_V_V2: 51.2
+    CX7_BARO_V_V2_RAW: 51200
   response: 7E8056216B3C800
 - expected_values:
-    MAZDA_BARO_V_V2: 52.48
+    CX7_BARO_V_V2_RAW: 52480
   response: 7E8056216B3CD00
